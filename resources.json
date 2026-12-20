@@ -1,0 +1,18 @@
+[
+  {
+    "name": "tanstack.com/query",
+    "url": "https://tanstack.com/query"
+  },
+  {
+    "name": "tanstack.com/table",
+    "url": "https://tanstack.com/table"
+  },
+  {
+    "name": "tanstack.com/virtual",
+    "url": "https://tanstack.com/virtual"
+  },
+  {
+    "name": "tanstack.com/router",
+    "url": "https://tanstack.com/router"
+  }
+]
